@@ -131,3 +131,40 @@ learning.db
 minion_logs/
 *.oj-debug.json
 oj-debug.*.json
+
+
+# Python virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Node dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python and build artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# AI model weights
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Local logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
