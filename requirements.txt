@@ -1,0 +1,1 @@
+These are planned dependencies. We will verify compatibility and install them only after resolving the Python security block.
